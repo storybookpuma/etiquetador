@@ -1,0 +1,40 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python envs
+.env/
+.venv/
+venv/
+env/
+
+# Data/cache/temp
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.tmp
+*.log
+
+# Large raw datasets (keep only required structure)
+images/train/*.zip
+images/test/*.zip
+
+# Do not ignore the following important data files
+!images/gt.json
+!images/gt_reduced.json
+
+images/train/
+images/test/
+
+
